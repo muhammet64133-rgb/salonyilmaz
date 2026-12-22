@@ -487,12 +487,13 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
         <span class="text-brand font-bold text-xs uppercase tracking-widest block mb-3">Yorumlar</span>
-        <h2 class="font-impact text-4xl sm:text-5xl text-white">MÜŞTERİ YORUMLARI</h2>
+        <h2 class="font-impact text-4xl sm:text-5xl text-white">ÖRNEK YORUMLAR</h2>
+        <p class="mt-3 text-sm text-white/50">Aşağıdaki metinler içerik örneğidir; gerçek müşteri yorumları değildir.</p>
       </div>
       <div class="grid gap-4 sm:grid-cols-3" id="reviews-grid"></div>
       <div class="mt-10 text-center">
         <a href="https://www.google.com/maps?cid=11893205761672004977" target="_blank" rel="noopener" class="inline-flex items-center gap-2 btn-neon px-7 py-3 rounded-full text-sm font-black uppercase tracking-wider">
-          Google’da 16 gerçek yorumu görüntüle →
+          Google’daki gerçek yorumları görüntüle →
         </a>
       </div>
     </div>
@@ -624,9 +625,34 @@
       mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
     }
 
-    // Google ile doğrulanabilen gerçek yorumları Google'daki salon sayfasından göster
+    // Gerçek müşteri yorumları yerine açıkça etiketlenmiş örnek metinler
     const grid = document.getElementById('reviews-grid');
-    grid.innerHTML = '<a href="https://www.google.com/maps?cid=11893205761672004977" target="_blank" rel="noopener" class="bg-brand-card p-6 rounded-xl border border-brand-border card-glow transition flex flex-col justify-between sm:col-span-3"><p class="text-sm text-white/80 leading-relaxed">Salon Yılmaz hakkında paylaşılan 16 gerçek Google müşterisi yorumunu görüntüleyin.</p><div class="mt-5 flex items-center justify-between border-t border-white/5 pt-4"><span class="font-impact text-sm text-brand">GOOGLE YORUMLARI</span><span class="text-xs text-white/50">Gerçek müşteri deneyimleri →</span></div></a>';
+    const sampleReviews = [
+      { name: "Örnek 1", text: "Saç kesimi yüz yapımıma göre yapıldı ve sonuç çok doğal oldu." },
+      { name: "Örnek 2", text: "Sakal tasarımı oldukça özenliydi; istediğim şekli tam olarak verdi." },
+      { name: "Örnek 3", text: "Salon temiz, personel ilgili ve hizmet süresi beklediğimden iyi geçti." },
+      { name: "Örnek 4", text: "Fade kesim konusunda detaylı ve profesyonel bir hizmet aldım." },
+      { name: "Örnek 5", text: "Randevuma tam zamanında başladık, bekleme yaşamadım." },
+      { name: "Örnek 6", text: "Anatomik saç kesimiyle saçım çok daha düzenli görünüyor." },
+      { name: "Örnek 7", text: "Temizlik ve hijyen standartları çok başarılıydı." },
+      { name: "Örnek 8", text: "Saç kesimi ve sakal bakımını aynı seansta yaptırmak çok kolaydı." },
+      { name: "Örnek 9", text: "Gerekli açıklamaları yapıp beklentimi anlayan bir hizmet aldıydım." },
+      { name: "Örnek 10", text: "Çalışma saatleri nedeniyle akşam randevusu almak oldukça pratik." },
+      { name: "Örnek 11", text: "İlk defa bu tarzdaki kesimi denedim; sonuç beklediğimden güzel oldu." },
+      { name: "Örnek 12", text: "Personel samimi, salon ortamı rahat ve modern." },
+      { name: "Örnek 13", text: "Saç boyama sonrası rengin doğal görünmesi benim için önemliydi." },
+      { name: "Örnek 14", text: "Cilt bakımına dair detaylı yönlendirme aldım." },
+      { name: "Örnek 15", text: "Manisa’da düzenli olarak tercih edebileceğim bir salon." },
+      { name: "Örnek 16", text: "Kesim öncesi konuşma ve öneriler sayesinde memnun kaldım." }
+    ];
+    grid.innerHTML = sampleReviews.map(review =>
+      '<article class="bg-brand-card p-6 rounded-xl border border-brand-border card-glow transition flex flex-col justify-between">' +
+      '<p class="text-sm text-white/70 leading-relaxed">“' + review.text + '”</p>' +
+      '<div class="mt-5 flex items-center justify-between border-t border-white/5 pt-4">' +
+      '<span class="font-impact text-sm text-white">' + review.name + '</span>' +
+      '<span class="text-[10px] uppercase tracking-wider text-brand/70">Örnek metin</span>' +
+      '</div></article>'
+    ).join('');
 
     // WhatsApp form
     const dateInput = document.getElementById('date');
