@@ -8,15 +8,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
   <!-- Favicon & PWA / Mobil Ana Ekran -->
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="apple-touch-icon" sizes="152x152" href="apple-touch-icon.png">
   <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#08080a">
   <meta name="msapplication-TileColor" content="#08080a">
-  <meta name="msapplication-TileImage" content="favicon.png">
+  <meta name="msapplication-TileImage" content="/android-chrome-192x192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Salon Yılmaz">
@@ -46,14 +46,14 @@
   <meta property="og:url" content="https://salonyilmaz.com.tr/">
   <meta property="og:title" content="Salon Yılmaz | Manisa Erkek Kuaförü – Tarzını Yükselt">
   <meta property="og:description" content="Manisa'da anatomik saç kesimi, sakal tasarımı ve erkek bakım. Arda Mahallesi. Hemen randevu alın: 0507 577 10 22.">
-  <meta property="og:image" content="https://salonyilmaz.com.tr/favicon.png">
+  <meta property="og:image" content="https://salonyilmaz.com.tr/resim1.jpg">
   <meta property="og:image:alt" content="Salon Yılmaz Manisa Erkek Kuaförü">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Salon Yılmaz | Manisa Erkek Kuaförü">
   <meta name="twitter:description" content="Manisa anatomik saç kesimi ve sakal tasarımı. Randevu: 0507 577 10 22.">
-  <meta name="twitter:image" content="https://salonyilmaz.com.tr/favicon.png">
+  <meta name="twitter:image" content="https://salonyilmaz.com.tr/resim1.jpg">
 
   <!-- Schema.org LocalBusiness / BarberShop -->
   <script type="application/ld+json">
@@ -66,7 +66,7 @@
     "description": "Manisa'da profesyonel erkek kuaförü. Anatomik saç kesimi, sakal tasarımı, fade ve kişisel bakım hizmetleri.",
     "url": "https://salonyilmaz.com.tr/",
     "image": "https://salonyilmaz.com.tr/favicon.png",
-    "logo": "https://salonyilmaz.com.tr/favicon.png",
+    "logo": "https://salonyilmaz.com.tr/android-chrome-512x512.png",
     "telephone": "+905075771022",
     "priceRange": "₺₺",
     "currenciesAccepted": "TRY",
@@ -127,6 +127,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="data.js"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -312,6 +313,10 @@
         <img
           src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=1000&auto=format&fit=crop"
           alt="Salon Yılmaz Model"
+          width="1000"
+          height="1000"
+          loading="eager"
+          fetchpriority="high"
           class="relative z-10 w-full max-w-md object-cover rounded-2xl border border-white/10 shadow-2xl grayscale hover:grayscale-0 transition duration-500"
         >
       </div>
@@ -409,6 +414,7 @@
       <div class="relative">
         <div class="absolute inset-0 bg-brand/10 blur-3xl rounded-full pointer-events-none"></div>
         <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=80"
+             width="900" height="675" loading="lazy"
              alt="Salon ortamı" class="relative z-10 w-full rounded-2xl border border-white/10 object-cover aspect-[4/3]">
       </div>
     </div>
@@ -424,16 +430,16 @@
     
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
       <div class="gallery-item">
-        <img src="resim1.jpg" alt="Salon Yılmaz Saç Kesimi" class="w-full h-64 object-cover">
+        <img src="resim1.jpg" alt="Salon Yılmaz Saç Kesimi" width="800" height="800" loading="lazy" class="w-full h-64 object-cover">
       </div>
       <div class="gallery-item">
-        <img src="resim2.jpg" alt="Salon Yılmaz Sakal Tasarımı" class="w-full h-64 object-cover">
+        <img src="resim2.jpg" alt="Salon Yılmaz Sakal Tasarımı" width="800" height="800" loading="lazy" class="w-full h-64 object-cover">
       </div>
       <div class="gallery-item">
-        <img src="resim3.jpg" alt="Salon Yılmaz Fade Kesim" class="w-full h-64 object-cover">
+        <img src="resim3.jpg" alt="Salon Yılmaz Fade Kesim" width="800" height="800" loading="lazy" class="w-full h-64 object-cover">
       </div>
       <div class="gallery-item">
-        <img src="resim4.jpg" alt="Salon Yılmaz Cilt Bakımı" class="w-full h-64 object-cover">
+        <img src="resim4.jpg" alt="Salon Yılmaz Cilt Bakımı" width="800" height="800" loading="lazy" class="w-full h-64 object-cover">
       </div>
     </div>
   </div>
@@ -585,6 +591,11 @@
     grid.innerHTML = '<a href="https://www.google.com/maps?cid=11893205761672004977" target="_blank" rel="noopener" class="bg-brand-card p-6 rounded-xl border border-brand-border card-glow transition flex flex-col justify-between sm:col-span-3"><p class="text-sm text-white/80 leading-relaxed">Salon Yılmaz hakkında paylaşılan 16 gerçek Google müşterisi yorumunu görüntüleyin.</p><div class="mt-5 flex items-center justify-between border-t border-white/5 pt-4"><span class="font-impact text-sm text-brand">GOOGLE YORUMLARI</span><span class="text-xs text-white/50">Gerçek müşteri deneyimleri →</span></div></a>';
 
     // WhatsApp form
+    const dateInput = document.getElementById('date');
+    if (dateInput) {
+      dateInput.min = new Date().toISOString().split('T')[0];
+    }
+
     document.getElementById('booking-form').addEventListener('submit', function(e) {
       e.preventDefault();
       const name = document.getElementById('name').value;
@@ -615,7 +626,7 @@
     if (heroTitle1) heroTitle1.textContent = savedData.hero.title1;
     if (heroTitle2) heroTitle2.textContent = savedData.hero.title2;
     if (heroDesc) heroDesc.childNodes[0].textContent = savedData.hero.description + " ";
-    if (heroImg) heroImg.src = savedData.hero.imageUrl;
+    if (heroImg && savedData.hero.image) heroImg.src = savedData.hero.image;
   });
 </script>
   
